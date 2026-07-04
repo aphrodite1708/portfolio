@@ -347,5 +347,6 @@ export const personalStudies: CaseStudy[] = [
     ],
     impact: 'A live AI-powered music studio web app with beat sequencer, voice recording, and AI-generated song blueprints.',
     tags: ['Brand Identity', 'UX', 'AI'],
+    link: 'https://tarra-ananda.vercel.app/',
   },
 ]
