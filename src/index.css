@@ -780,6 +780,26 @@ button { cursor: pointer; font-family: inherit; }
   line-height: 1.65;
 }
 
+.cs-live-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 1.25rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--red);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(200, 16, 46, 0.35);
+  padding-bottom: 0.1rem;
+  transition: border-color 0.15s, color 0.15s;
+}
+
+.cs-live-link:hover {
+  color: var(--red);
+  border-color: var(--red);
+}
+
 /* Creative toolkit */
 .cs-toolkit { margin-top: 4rem; padding-top: 3rem; border-top: 1px solid var(--border); }
 .cs-toolkit-label { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: var(--text-dim); margin-bottom: 2rem; }

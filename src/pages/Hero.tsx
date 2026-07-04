@@ -36,7 +36,7 @@ export default function Hero() {
           <div className="hero-emblem" ref={emblemRef} style={{ transition: 'transform 0.15s ease-out' }}>
             <div className="hero-emblem-inner">
               <div className="hero-initial">TA</div>
-              <div className="hero-initial-sub">◆ Portfolio 2025 ◆</div>
+              <div className="hero-initial-sub">◆ Portfolio 2026 ◆</div>
             </div>
           </div>
         </div>

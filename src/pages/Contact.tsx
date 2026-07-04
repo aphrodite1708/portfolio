@@ -41,7 +41,7 @@ export default function Contact() {
         <div className="container">
           <div className="footer-inner">
             <div className="footer-logo">Tarra <span>Ananda</span></div>
-            <div className="footer-copy">◆ Founder Associate · Creative Strategy · 2025</div>
+            <div className="footer-copy">◆ Founder Associate · Creative Strategy · 2026</div>
           </div>
         </div>
       </footer>

@@ -92,6 +92,16 @@ function CaseStudyCard({ study }: { study: CaseStudy }) {
             </div>
           )}
           <div className="cs-impact">{study.impact}</div>
+          {study.link && (
+            <a
+              className="cs-live-link"
+              href={study.link}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View live →
+            </a>
+          )}
         </div>
       </div>
       {lightbox && (

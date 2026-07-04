@@ -18,6 +18,7 @@ export interface CaseStudy {
   sections: { heading: string; content: string | string[] | BulletGroup[] }[]
   impact: string
   tags: string[]
+  link?: string
   media?: CaseStudyMedia[]
   workflow?: string[]
 }
@@ -310,7 +311,7 @@ export const creativeStudies: CaseStudy[] = [
 export const personalStudies: CaseStudy[] = [
   {
     id: 'dear-stranger',
-    number: '06',
+    number: '01',
     title: 'Dear Stranger',
     role: 'Product Concept · Branding · UX Thinking · Creative Direction',
     overview: 'People often struggle to express feelings they can\'t say out loud.',
@@ -326,10 +327,11 @@ export const personalStudies: CaseStudy[] = [
     ],
     impact: 'A fully playable web app with multiple social games, player accounts, and a members-only community space.',
     tags: ['Product', 'UX', 'Creative Direction'],
+    link: 'https://playdearstranger.com',
   },
   {
     id: 'ts-studio',
-    number: '07',
+    number: '02',
     title: "T's Studio",
     role: 'Brand Identity · Website Planning · Creative Direction · UX',
     overview: 'Create a digital identity for a music-focused brand that feels immersive, modern, and emotionally connected to artists.',
