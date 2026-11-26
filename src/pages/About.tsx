@@ -1,7 +1,6 @@
 const PILLARS = [
   { title: 'Strategy', desc: 'Turning founder vision into clear, executable roadmaps.' },
   { title: 'Operations', desc: 'Building systems that let founders focus on what matters most.' },
-  { title: 'Creative', desc: 'Crafting content and campaigns that capture attention and drive action.' },
   { title: 'Partnerships', desc: 'Managing relationships that generate real business outcomes.' },
 ]
 
@@ -20,8 +19,8 @@ export default function About() {
               <div className="about-quote-mark">"</div>
               <p className="about-text">
                 Helping founders grow their business through{' '}
-                <strong>strategy, operations,</strong> and{' '}
-                <strong>creative execution.</strong>
+                <strong>strategy</strong> and{' '}
+                <strong>operations.</strong>
               </p>
             </div>
           </div>
@@ -29,7 +28,7 @@ export default function About() {
           <div>
             <div className="section-eyebrow">About</div>
             <p className="about-body">
-              With 4 years of experience across both Founder Associate and Creative Strategy roles, I work at the intersection of operations and creativity — stepping in as a trusted partner to founders who need more than task execution. Whether it's managing the moving pieces of a creator business, building community around a new product, or developing content that reaches millions, I bring clarity and momentum to complex challenges.
+              With 4 years of experience in Founder Associate roles, I work at the intersection of operations and strategy — stepping in as a trusted partner to founders who need more than task execution. Whether it's managing the moving pieces of a creator business, building community around a new product, or keeping complex operations running smoothly, I bring clarity and momentum to complex challenges.
             </p>
             <p className="about-body">
               I've helped multiple influencers grow their audiences, managed partnerships with 50+ brands, and worked across industries including hospitality, real estate, recruitment, e-commerce, and AI startups — always focused on outcomes, not just outputs.

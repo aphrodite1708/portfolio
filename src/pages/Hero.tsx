@@ -14,13 +14,13 @@ export default function Hero() {
       <div className="hero-glow" />
       <div className="hero-inner">
         <div style={{ position: 'relative', zIndex: 1 }}>
-          <div className="hero-eyebrow">Founder Associate · Creative Strategy</div>
+          <div className="hero-eyebrow">Founder Associate</div>
           <h1 className="hero-name">
             Tarra
             <em>Ananda.</em>
           </h1>
           <p className="hero-tagline">
-            4 years helping founders grow — through strategy, operations, and creative execution. 50+ brands. Multiple creators scaled.
+            4 years helping founders grow — through strategy and operations. 50+ brands. Multiple creators scaled.
           </p>
           <div className="hero-actions">
             <button className="btn-red" onClick={() => navigate('case-studies')}>
